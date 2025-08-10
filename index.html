@@ -1,0 +1,404 @@
+<!-- FILE: index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tanmay Kadlag — Data Engineer & ML Practitioner</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Tanmay Kadlag — Consultant at Deloitte. Data engineer & ML practitioner focused on predictive modeling, Azure data platforms and production ML pipelines." />
+  <link rel="canonical" href="https://USERNAME.github.io/REPO/" /> <!-- <-- REPLACE with your live URL -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Tanmay Kadlag — Data Engineer & ML Practitioner" />
+  <meta property="og:description" content="Consultant at Deloitte — engineering and innovation; building data platforms, ML pipelines and production-grade forecasting systems." />
+  <meta property="og:image" content="tanmay_kadlag_photo.jpg" />
+
+  <!-- Preload stylesheet -->
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Progressive enhancement note:
+       The contact form is wired to Formspree in HTML (action attribute).
+       Do not expose your email on the page; configure email forwarding at your form provider. -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="brand-link" href="#main" aria-label="Go to main content">Tanmay Kadlag</a>
+        <div class="brand-sub">Consultant, Technology & Transformation — Deloitte</div>
+      </div>
+
+      <div class="header-actions">
+        <nav class="main-nav" aria-label="Primary">
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#contact" class="cta">Hire / Contact</a>
+        </nav>
+
+        <button id="theme-toggle" class="btn-icon" aria-pressed="false" aria-label="Toggle color scheme">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container" role="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <!-- Circular headshot: place tanmay_kadlag_photo.jpg in repo root -->
+        <!-- Tiny blurred CSS placeholder is handled in CSS (class .photo--blur) -->
+        <div class="photo photo--blur" aria-hidden="true"></div>
+        <img id="hero-photo" src="tanmay_kadlag_photo.jpg" alt="Tanmay Kadlag — Consultant at Deloitte (FMCG)" class="photo-img" width="400" height="400" loading="lazy" decoding="async">
+      </div>
+
+      <div class="hero-right">
+        <h1 id="hero-title">Tanmay Kadlag</h1>
+        <p class="headline">Consultant — Technology & Transformation (Engineering & Innovation), Deloitte</p>
+        <p class="hero-summary">
+          Engineer-focused data professional building production-ready data platforms and ML pipelines for FMCG clients. I lead industrialisation of forecasting and monitoring systems, turning models into dependable operational services that improve forecast accuracy and deployment efficiency.
+        </p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="Tanmay_Kadlag_Resume.pdf" download aria-label="Download resume (opens Tanmay_Kadlag_Resume.pdf)">Download Resume</a>
+          <a class="btn btn-ghost" href="#contact">Hire / Contact</a>
+        </div>
+
+        <ul class="hero-meta">
+          <li><strong>Location:</strong> Pune, India</li>
+          <li><strong>Availability:</strong> Open to new opportunities — open to relocation & remote roles</li>
+          <li class="social-row" aria-hidden="false">
+            <a class="social-link" href="http://www.linkedin.com/in/tanmay-kadlag25" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn — Tanmay Kadlag">
+              <!-- LinkedIn icon uses currentColor -->
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM0 24h5V7H0v17zM7.5 7h4.7v2.3h.1c.66-1.25 2.27-2.56 4.67-2.56C22.2 6.74 24 9.04 24 13.2V24h-5v-9.4c0-2.3-.04-5.26-3.2-5.26-3.2 0-3.7 2.5-3.7 5.06V24h-5V7z"/></svg>
+            </a>
+            <a class="social-link" href="https://www.instagram.com/tanmaystarart/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram — Tanmaystarart">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.2 2.4.4.6.2 1 .5 1.5 1 .5.5.8 1 1 1.5.2.5.3 1.2.4 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.2 1.9-.4 2.4-.2.6-.5 1-1 1.5-.5.5-1 .8-1.5 1-.5.2-1.2.3-2.4.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.2-2.4-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-1-1-1.5-.2-.5-.3-1.2-.4-2.4C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.2-1.9.4-2.4.2-.6.5-1 1-1.5.5-.5 1-0.8 1.5-1 .5-.2 1.2-.3 2.4-.4C8.4 2.2 8.8 2.2 12 2.2z"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="container-narrow">
+        <h2 id="about-title">About me</h2>
+        <p class="about-lead">
+          I build end-to-end data engineering solutions and production ML workflows for FMCG clients at Deloitte — from reliable ingestion and feature pipelines to automated deployment and monitoring. My work focuses on measurable business outcomes: improving forecast accuracy, increasing deployment efficiency and reducing operational overhead.
+        </p>
+
+        <div class="about-grid">
+          <div>
+            <h3>Core focus</h3>
+            <ul>
+              <li>Data engineering & pipeline industrialization</li>
+              <li>Production ML deployment, monitoring and retraining</li>
+              <li>Azure data platforms, Scala & Python engineering</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Career highlights</h3>
+            <ul>
+              <li>Led industrialisation of a national forecasting pipeline and improved deployment efficiency by 30%.</li>
+              <li>Designed end-to-end data generation frameworks that improved model inputs and boosted prediction accuracy.</li>
+              <li>Implemented monitoring and retraining triggers to keep production models reliable and reduce manual maintenance.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title">Projects — Selected work</h2>
+
+        <!-- Projects grid -->
+        <div class="projects-grid">
+          <!-- Project 1: Sales Forecasting Industrialization (from resume) -->
+          <article class="project-card" tabindex="0" aria-labelledby="proj-1-title">
+            <header>
+              <h3 id="proj-1-title">Sales Forecasting Industrialization</h3>
+              <p class="project-role">Lead Data Engineer / ML Engineer — Deloitte</p>
+            </header>
+            <div class="project-body">
+              <p class="project-desc">
+                Industrialised a country-level sales forecast pipeline, integrating models with client platforms and establishing production deployment workflows.
+              </p>
+              <ul class="project-details">
+                <li><strong>Challenge:</strong> Manual, error-prone model deployments and inconsistent data inputs across regions.</li>
+                <li><strong>Solution:</strong> Rebuilt end-to-end pipeline using Azure Databricks, ADF and ADLS with CI/CD deployment patterns and automated feature generation using Scala & Python.</li>
+                <li><strong>Result:</strong> Improved model deployment efficiency by ~30% and reduced prediction errors for clients in FMCG domain.</li>
+                <li><strong>Tech:</strong> Azure Databricks, Azure Data Factory, ADLS, Python, Scala, SQL</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2: Data Generation Framework (resume) -->
+          <article class="project-card" tabindex="0" aria-labelledby="proj-2-title">
+            <header>
+              <h3 id="proj-2-title">End-to-End Data Generation Framework</h3>
+              <p class="project-role">Data Engineer — Deloitte</p>
+            </header>
+            <div class="project-body">
+              <p class="project-desc">
+                Built a reusable framework for deterministic feature generation and data validation to provide consistent inputs to multiple forecasting models.
+              </p>
+              <ul class="project-details">
+                <li><strong>Challenge:</strong> Feature drift and inconsistent preprocessing caused accuracy degradation across release cycles.</li>
+                <li><strong>Solution:</strong> Implemented standardized feature pipelines with schema checks, deterministic aggregations and versioned artifacts stored in ADLS.</li>
+                <li><strong>Result:</strong> Improved data readiness and model accuracy; enabled reproducible model training across teams.</li>
+                <li><strong>Tech:</strong> Python, Scala, Azure Data Lake, Delta tables, SQL</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3: Report Automation & Power BI (resume) -->
+          <article class="project-card" tabindex="0" aria-labelledby="proj-3-title">
+            <header>
+              <h3 id="proj-3-title">Report Automation & Power BI Optimization</h3>
+              <p class="project-role">Analytics Engineer — Deloitte</p>
+            </header>
+            <div class="project-body">
+              <p class="project-desc">
+                Automated Excel-based reporting and reworked Power BI backends to support near real-time model monitoring and reduce manual reporting.
+              </p>
+              <ul class="project-details">
+                <li><strong>Challenge:</strong> Slow refreshes and manual report stitching delayed insights for regional teams.</li>
+                <li><strong>Solution:</strong> Implemented ETL-driven datasets, optimized DAX measures, and automated daily report generation scripts.</li>
+                <li><strong>Result:</strong> Cut manual reporting time by ~30% and improved dashboard refresh performance by ~25%.</li>
+                <li><strong>Tech:</strong> Power BI, SQL, Scala, Excel automation</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 4: Model Monitoring & Retraining System (synthesized from resume) -->
+          <article class="project-card" tabindex="0" aria-labelledby="proj-4-title">
+            <header>
+              <h3 id="proj-4-title">Model Monitoring & Retraining System</h3>
+              <p class="project-role">ML Ops — Deloitte (implemented with client teams)</p>
+            </header>
+            <div class="project-body">
+              <p class="project-desc">
+                Built monitoring pipelines and retraining triggers to detect performance drift and automate retraining workflows for production models.
+              </p>
+              <ul class="project-details">
+                <li><strong>Challenge:</strong> Model performance drift without clear operational triggers leading to stale predictions.</li>
+                <li><strong>Solution:</strong> Created traffic-light health dashboards, automatic alerts and retraining pipelines tied to performance thresholds.</li>
+                <li><strong>Result:</strong> Increased pipeline reliability and reduced manual maintenance, contributing to a 20% increase in pipeline efficiency.</li>
+                <li><strong>Tech:</strong> Python, Azure Databricks, Power BI (monitoring)</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 5: Churn & Sales Recommendation Model (detailed) -->
+          <article class="project-card" tabindex="0" aria-labelledby="proj-5-title">
+            <header>
+              <h3 id="proj-5-title">Churn Prediction & Sales Recommendation Engine</h3>
+              <p class="project-role">Data Scientist / ML Engineer — Deloitte (project lead)</p>
+            </header>
+            <div class="project-body">
+              <p class="project-desc">
+                End-to-end model delivering churn scores and product-level sales recommendations to field teams; prioritized interventions where ROI was highest.
+              </p>
+              <ul class="project-details">
+                <li><strong>Challenge:</strong> Clients lacked prioritized intervention lists and suffered customer churn without targeted retention strategies.</li>
+                <li><strong>Solution:</strong> Built feature pipelines, engineered customer-level features, applied ensemble models and produced per-customer recommendations surfaced in Power BI.</li>
+                <li><strong>Result:</strong> Modelled outcomes yielded improved targeting and contributed to measurable uplift in retention metrics (internal performance improvements noted on resume).</li>
+                <li><strong>Tech:</strong> Python, SQL, Azure Databricks, Power BI</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 6: Deployment & CI/CD for Models (detailed) -->
+          <article class="project-card" tabindex="0" aria-labelledby="proj-6-title">
+            <header>
+              <h3 id="proj-6-title">Model Deployment, CI/CD & Production Hardening</h3>
+              <p class="project-role">ML Engineer / Deployment Lead — Deloitte</p>
+            </header>
+            <div class="project-body">
+              <p class="project-desc">
+                Implemented CI/CD pipelines for model packaging, automated testing, and staged deployment to reduce friction between data science and production environments.
+              </p>
+              <ul class="project-details">
+                <li><strong>Challenge:</strong> Manual model handoffs and environment mismatch caused frequent rollbacks and delays.</li>
+                <li><strong>Solution:</strong> Introduced containerized model builds, automated integration tests, and deployment gates integrated with Azure DevOps/ADF schedules.</li>
+                <li><strong>Result:</strong> Reduced deployment failures and decreased time-to-production for models — supporting the +30% deployment efficiency gains reported in role responsibilities.</li>
+                <li><strong>Tech:</strong> Docker, Azure DevOps, Azure Data Factory, Databricks</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="container-narrow">
+        <h2 id="skills-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h4>Cloud & Data Platforms</h4>
+            <p>Azure Data Factory · Azure Databricks · ADLS · Azure Cloud</p>
+          </div>
+
+          <div class="skill-card">
+            <h4>Languages & Tools</h4>
+            <p>Python · Scala · SQL · Power BI · Excel Automation</p>
+          </div>
+
+          <div class="skill-card">
+            <h4>ML & Analytics</h4>
+            <p>Predictive Modeling · Model Tuning · Model Deployment · Monitoring</p>
+          </div>
+
+          <div class="skill-card">
+            <h4>Other</h4>
+            <p>Project Management · Report Automation · Stakeholder Communication</p>
+          </div>
+        </div>
+
+        <!-- Skill proficiency bars (suggested percentages — edit in CSS or here if desired) -->
+        <div class="skill-bars" aria-hidden="false">
+          <!-- NOTE: percent bars are example/suggested values — resume did not list numeric proficiencies -->
+          <div class="bar"><span class="bar-label">Python</span><progress value="90" max="100">90%</progress></div>
+          <div class="bar"><span class="bar-label">Scala</span><progress value="95" max="100">95%</progress></div>
+          <div class="bar"><span class="bar-label">Azure</span><progress value="85" max="100">85%</progress></div>
+          <div class="bar"><span class="bar-label">Power BI</span><progress value="75" max="100">75%</progress></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 id="experience-title">Experience</h2>
+
+        <ol class="timeline" role="list">
+          <li class="timeline-item" aria-labelledby="exp-1-title">
+            <h3 id="exp-1-title">Consultant — Deloitte (Technology & Transformation, Engineering, Innovation)</h3>
+            <p class="muted">May 2024 — Present | Pune, India</p>
+
+            <ul>
+              <li>Led industrialisation of a predictive analysis pipeline for a country, achieving full integration with existing platforms and improving model deployment efficiency by 30%.</li>
+              <li>Developed an end-to-end data generation framework using Scala & Python to prepare data for machine learning models and improve sales prediction accuracy.</li>
+              <li>Designed and launched new ML models with the innovation team, improving model performance by 10% using advanced clustering approaches.</li>
+              <li>Integrated models into operational workflows with retraining triggers, increasing pipeline efficiency by 20% and reducing manual intervention.</li>
+            </ul>
+          </li>
+
+          <li class="timeline-item" aria-labelledby="exp-2-title">
+            <h3 id="exp-2-title">Analyst — Deloitte (Cloud Engineering)</h3>
+            <p class="muted">Jul 2022 — May 2024 | Mumbai, India</p>
+
+            <ul>
+              <li>Preprocessed and structured large datasets, improving predictive analysis accuracy by 30% for churn and sales recommendations.</li>
+              <li>Automated report generation using Scala and Excel, reducing manual reporting work by ~30%.</li>
+              <li>Optimized Power BI backend and refresh patterns, improving refresh times by ~25% to enable near real-time dashboards.</li>
+              <li>Set up model health monitoring and traffic-light retraining triggers to maintain consistent model accuracy in production.</li>
+            </ul>
+          </li>
+
+          <!-- Leadership / Campus -->
+          <li class="timeline-item" aria-labelledby="exp-3-title">
+            <h3 id="exp-3-title">Leadership & Campus Activities (VNIT)</h3>
+            <p class="muted">2019 — VNIT Nagpur</p>
+            <ul>
+              <li>Event Manager, CEO Event — Orchestrated VNIT entrepreneurship event (logistics, speakers, engagement).</li>
+              <li>Core Member, Yoga Club — Organized workshops with sustained participant growth.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="section" aria-labelledby="edu-title">
+      <div class="container-narrow">
+        <h2 id="edu-title">Education & Certifications</h2>
+
+        <div class="edu-grid">
+          <div class="edu-item">
+            <h3>Bachelor of Technology — Electrical & Electronics Engineering</h3>
+            <p>Visvesvaraya National Institute of Technology (VNIT), Nagpur — 2018–2022</p>
+          </div>
+
+          <div class="edu-item">
+            <h3>Selected Certifications & Courses</h3>
+            <ul>
+              <li>Cloud Digital Leader — Google (Sep 2022)</li>
+              <li>Python for Data Science, AI & Development — IBM (Jun 2024)</li>
+              <li>Data Science Methodology — IBM (May 2024)</li>
+              <li>Machine Learning Specialization by Andrew Ng— DeepLearning.Ai and Stanford Online (Jul 2025) </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container-narrow">
+        <h2 id="contact-title">Contact — Hire or Collaborate</h2>
+
+        <p class="muted">
+          Looking for a results-driven Data Engineer & ML Practitioner?. Open to new opportunities — share the role link or job description and I’ll respond within 48 hours.
+        </p>
+
+        <!-- Formspree: action set to your Formspree endpoint as requested.
+             IMPORTANT: keep email out of public HTML. Configure email forwarding at Formspree dashboard. -->
+        <form id="contact-form" class="contact-form" action="https://formspree.io/f/mblkqkka" method="POST" aria-describedby="contact-feedback" novalidate>
+          <!-- Formspree recognizes standard field names; keep them. -->
+          <label for="cf-name">Name <span aria-hidden="true">*</span></label>
+          <input id="cf-name" name="name" type="text" required autocomplete="name">
+
+          <label for="cf-email">Email <span aria-hidden="true">*</span></label>
+          <input id="cf-email" name="email" type="email" required autocomplete="email">
+
+          <label for="cf-subject">Subject</label>
+          <input id="cf-subject" name="subject" type="text" placeholder="Position or project name">
+
+          <label for="cf-message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="cf-message" name="message" rows="6" required placeholder="Brief note about the role or project"></textarea>
+
+          <!-- Optional: tell Formspree where to redirect after success (can be configured in dashboard) -->
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Send message</button>
+            <button type="reset" class="btn-ghost">Reset</button>
+          </div>
+
+          <!-- Accessible feedback region -->
+          <div id="contact-feedback" class="sr-only" aria-live="polite"></div>
+
+          <!-- noscript fallback (DO NOT publish your email here if you want privacy) -->
+          <noscript>
+            <p class="muted">JavaScript is disabled. To contact me, please configure your email client — replace the placeholder below with your contact email in the code or use your form provider:</p>
+            <p class="muted">mailto:REPLACE_WITH_EMAIL</p>
+          </noscript>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="yr"></span> Tanmay Kadlag. Portfolio uses Formspree to process messages; the static host does not store form submissions.</p>
+      <p class="privacy-note">Privacy: The contact form provider (Formspree) will process data submitted via the contact form. </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
